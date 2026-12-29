@@ -17,16 +17,6 @@ Built for friends to play together from anywhere, with private rooms, personaliz
 - Detailed match history and scorecards
 - Emoji reactions, sound effects and haptic feedback
 
-## 👥 Player Profiles
-
-The game supports six dedicated player profiles.
-
-- Tintin
-- Saahil
-- Raj
-- Sayan
-- Rax
-- Bhola
 
 Each player sets a personal security question and answer on their first login.
 
